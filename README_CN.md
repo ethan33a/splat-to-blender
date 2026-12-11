@@ -14,17 +14,17 @@
 ## 4 个同运镜左右对比展示 Demo
 
 > **左侧**：真实原视频 / 实拍照片 &nbsp;|&nbsp; **右侧**：100% 独立可编辑 Blender 5.2 模型（完全同步原机位运镜）  
-> 点击下方任意海报查看完整左右对比 MP4（H.264 `yuv420p`，单条 2–5 MB）。
+> 下方 4 个预览均**内联自动循环播放**（24-bit 全彩动画 WebP，单条 1–2 MB）——点击任意画面即可查看原画高清 MP4。
 
 | Demo 1 — Mip-NeRF 360 `room`（大客厅标杆） | Demo 2 — Mip-NeRF 360 `counter`（精细台面） |
 | :---: | :---: |
-| [![Demo 1 海报](./assets/demos/demo_01_mipnerf360_room_poster.jpg)](./assets/demos/demo_01_mipnerf360_room.mp4) | [![Demo 2 海报](./assets/demos/demo_02_mipnerf360_counter_poster.jpg)](./assets/demos/demo_02_mipnerf360_counter.mp4) |
-| **参数化 S 形弧线三角钢琴**（7 组八度黑白键+踏板支架）、**真 2 腿 C 形悬臂茶几**（沙发侧零干涉）、开放书架与松木地板 · `293 网格` · **`0` 跨家具干涉 · `0` 物理违规** · [观看 MP4 (4.0 MB)](./assets/demos/demo_01_mipnerf360_room.mp4) | **双源互补去反光伪影**：64 段平滑 `EdgeSplit` 中空不锈钢碗与干净台面硬表面 · `40 网格` · **`98.7%` 3DGS 覆盖 · `0` 干涉 · `0` 物理违规** · [观看 MP4 (3.8 MB)](./assets/demos/demo_02_mipnerf360_counter.mp4) |
+| [![Demo 1 自动播放预览](./assets/demos/demo_01_preview.webp)](./assets/demos/demo_01_mipnerf360_room.mp4) | [![Demo 2 自动播放预览](./assets/demos/demo_02_preview.webp)](./assets/demos/demo_02_mipnerf360_counter.mp4) |
+| **参数化 S 形弧线三角钢琴**（7 组八度黑白键+踏板支架）、**真 2 腿 C 形悬臂茶几**（沙发侧零干涉）、开放书架与松木地板 · `293 网格` · **`0` 跨家具干涉 · `0` 物理违规** · [原画 MP4 (4.0 MB)](./assets/demos/demo_01_mipnerf360_room.mp4) | **双源互补去反光伪影**：64 段平滑 `EdgeSplit` 中空不锈钢碗与干净台面硬表面 · `40 网格` · **`98.7%` 3DGS 覆盖 · `0` 干涉 · `0` 物理违规** · [原画 MP4 (3.8 MB)](./assets/demos/demo_02_mipnerf360_counter.mp4) |
 
 | Demo 3 — 手机竖屏实拍 Loft 公寓（单条 MP4 走拍） | Demo 4 — 手机实拍三室两厅+玄关（多房间走拍） |
 | :---: | :---: |
-| [![Demo 3 海报](./assets/demos/demo_03_loft_studio_mp4_poster.jpg)](./assets/demos/demo_03_loft_studio_mp4.mp4) | [![Demo 4 海报](./assets/demos/demo_04_compact_2br_mp4_poster.jpg)](./assets/demos/demo_04_compact_2br_mp4.mp4) |
-| **无缝一体开槽下沉水槽**、精准双联 86 插座、**滚筒洗衣机模板**、齐墙内嵌背光展示柜、橡木地板与千鸟格纹理 · `156 网格` · **`0` 凸出穿墙 · `0` 干涉 · `0` 物理违规** · [观看 MP4 (5.0 MB)](./assets/demos/demo_03_loft_studio_mp4.mp4) | **单条实拍还原三室+玄关走廊**：主卧真实东墙床头与南墙深窗台、薄荷绿地铁砖浴室（**落地裙边马桶模板**、磨砂玻璃门、7 折浴帘、弯管花洒）、厨房洞洞板与洗衣机 · `166 网格` · **`0` 干涉 · `0` 物理违规** · [观看 MP4 (2.0 MB)](./assets/demos/demo_04_compact_2br_mp4.mp4) |
+| [![Demo 3 自动播放预览](./assets/demos/demo_03_preview.webp)](./assets/demos/demo_03_loft_studio_mp4.mp4) | [![Demo 4 自动播放预览](./assets/demos/demo_04_preview.webp)](./assets/demos/demo_04_compact_2br_mp4.mp4) |
+| **无缝一体开槽下沉水槽**、精准双联 86 插座、**滚筒洗衣机模板**、齐墙内嵌背光展示柜、橡木地板与千鸟格纹理 · `156 网格` · **`0` 凸出穿墙 · `0` 干涉 · `0` 物理违规** · [原画 MP4 (5.0 MB)](./assets/demos/demo_03_loft_studio_mp4.mp4) | **单条实拍还原三室+玄关走廊**：主卧真实东墙床头与南墙深窗台、薄荷绿地铁砖浴室（**落地裙边马桶模板**、磨砂玻璃门、7 折浴帘、弯管花洒）、厨房洞洞板与洗衣机 · `166 网格` · **`0` 干涉 · `0` 物理违规** · [原画 MP4 (2.0 MB)](./assets/demos/demo_04_compact_2br_mp4.mp4) |
 
 ---
 

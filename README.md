@@ -14,17 +14,17 @@
 ## 4 Camera-Locked Side-by-Side Showcase Demos
 
 > **Left**: Original Real Capture / Handheld MP4 &nbsp;|&nbsp; **Right**: 100% Editable Blender 5.2 Model (Exact Synced Camera Trajectory)  
-> Click any poster below to watch its synchronized side-by-side MP4 video (H.264 `yuv420p`, 2–5 MB each).
+> All 4 previews below **autoplay & loop inline** (full-color animated WebP, 1–2 MB each) — click any preview to open its full-resolution H.264 MP4.
 
 | Demo 1 — Mip-NeRF 360 `room` (Full Living Room) | Demo 2 — Mip-NeRF 360 `counter` (Dense Tabletop) |
 | :---: | :---: |
-| [![Demo 1 Poster](./assets/demos/demo_01_mipnerf360_room_poster.jpg)](./assets/demos/demo_01_mipnerf360_room.mp4) | [![Demo 2 Poster](./assets/demos/demo_02_mipnerf360_counter_poster.jpg)](./assets/demos/demo_02_mipnerf360_counter.mp4) |
-| **Parametric S-curved Baby Grand Piano** (7-octave keys & pedal lyre), **2-leg C-shaped cantilever coffee table** (zero sofa collision), open bookshelves, pine plank floor · `293 meshes` · **`0` cross-assembly BVH · `0` physics** · [Watch MP4 (4.0 MB)](./assets/demos/demo_01_mipnerf360_room.mp4) | **Dual-source artefact rejection**: 64-seg smooth `EdgeSplit` hollow stainless bowls & clean countertop geometry (no shiny-reflection blobs) · `40 meshes` · **`98.7%` 3DGS coverage · `0` BVH · `0` physics** · [Watch MP4 (3.8 MB)](./assets/demos/demo_02_mipnerf360_counter.mp4) |
+| [![Demo 1 Autoplay Preview](./assets/demos/demo_01_preview.webp)](./assets/demos/demo_01_mipnerf360_room.mp4) | [![Demo 2 Autoplay Preview](./assets/demos/demo_02_preview.webp)](./assets/demos/demo_02_mipnerf360_counter.mp4) |
+| **Parametric S-curved Baby Grand Piano** (7-octave keys & pedal lyre), **2-leg C-shaped cantilever coffee table** (zero sofa collision), open bookshelves, pine plank floor · `293 meshes` · **`0` cross-assembly BVH · `0` physics** · [Full HD MP4 (4.0 MB)](./assets/demos/demo_01_mipnerf360_room.mp4) | **Dual-source artefact rejection**: 64-seg smooth `EdgeSplit` hollow stainless bowls & clean countertop geometry (no shiny-reflection blobs) · `40 meshes` · **`98.7%` 3DGS coverage · `0` BVH · `0` physics** · [Full HD MP4 (3.8 MB)](./assets/demos/demo_02_mipnerf360_counter.mp4) |
 
 | Demo 3 — Handheld MP4 Loft Studio (Single Smartphone Walk-Through) | Demo 4 — Handheld MP4 3-Room 2BR + Foyer (Multi-Room Walk-Through) |
 | :---: | :---: |
-| [![Demo 3 Poster](./assets/demos/demo_03_loft_studio_mp4_poster.jpg)](./assets/demos/demo_03_loft_studio_mp4.mp4) | [![Demo 4 Poster](./assets/demos/demo_04_compact_2br_mp4_poster.jpg)](./assets/demos/demo_04_compact_2br_mp4.mp4) |
-| **Seamless monolithic recessed sink**, pinpoint dual 86 wall outlets, **front-load washer template**, flush recessed backlit cabinet, oak plank & gingham shaders · `156 meshes` · **`0` protruding · `0` BVH · `0` physics** · [Watch MP4 (5.0 MB)](./assets/demos/demo_03_loft_studio_mp4.mp4) | **3 rooms + entryway foyer** from 1 handheld MP4: east-headboard bedroom + south sliding window bay, glossy mint subway-tile bath (**modern toilet template**, frosted glass door, pleated curtain, curved shower hose), kitchenette + pegboard · `166 meshes` · **`0` BVH · `0` physics** · [Watch MP4 (2.0 MB)](./assets/demos/demo_04_compact_2br_mp4.mp4) |
+| [![Demo 3 Autoplay Preview](./assets/demos/demo_03_preview.webp)](./assets/demos/demo_03_loft_studio_mp4.mp4) | [![Demo 4 Autoplay Preview](./assets/demos/demo_04_preview.webp)](./assets/demos/demo_04_compact_2br_mp4.mp4) |
+| **Seamless monolithic recessed sink**, pinpoint dual 86 wall outlets, **front-load washer template**, flush recessed backlit cabinet, oak plank & gingham shaders · `156 meshes` · **`0` protruding · `0` BVH · `0` physics** · [Full HD MP4 (5.0 MB)](./assets/demos/demo_03_loft_studio_mp4.mp4) | **3 rooms + entryway foyer** from 1 handheld MP4: east-headboard bedroom + south sliding window bay, glossy mint subway-tile bath (**modern toilet template**, frosted glass door, pleated curtain, curved shower hose), kitchenette + pegboard · `166 meshes` · **`0` BVH · `0` physics** · [Full HD MP4 (2.0 MB)](./assets/demos/demo_04_compact_2br_mp4.mp4) |
 
 ---
 

@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify-skill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install lightweight test dependencies
+        run: python -m pip install pytest numpy scipy Pillow matplotlib
+      - name: Run portable skill package tests
+        run: pytest -q tests/test_skill_package.py
+      - name: Verify shell script syntax
+        run: bash -n scripts/setup.sh scripts/install_skill.sh

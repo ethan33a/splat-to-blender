@@ -1,0 +1,27 @@
+{
+  "name": "splat-to-blender-marketplace",
+  "owner": {
+    "name": "ethan33a"
+  },
+  "metadata": {
+    "description": "Dual-source 3D Gaussian Splatting + Video to editable Blender 5.2+ Agent Skill with parametric furniture templates and 5-Gate Strict QA."
+  },
+  "plugins": [
+    {
+      "name": "splat-to-blender",
+      "source": "./",
+      "description": "Turn handheld videos or multi-view photos into clean, 100% editable, interference-free Blender 5.2+ Cycles/AgX 3D scenes via pycolmap + Brush 3DGS + parametric furniture templates + 5-Gate Strict QA.",
+      "version": "1.9.0",
+      "keywords": [
+        "blender",
+        "3dgs",
+        "gaussian-splatting",
+        "3d-reconstruction",
+        "brush",
+        "pycolmap",
+        "video-to-3d"
+      ],
+      "license": "MIT"
+    }
+  ]
+}

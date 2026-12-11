@@ -1,0 +1,21 @@
+[project]
+name = "splat-to-blender"
+version = "1.9.0"
+description = "Agent Skill for dual-source 3D Gaussian Splatting + Video reconstruction into clean, editable, interference-free Blender 5.2+ scenes."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "Pillow>=10.0",
+    "matplotlib>=3.8",
+    "pycolmap>=3.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,12 @@
+---
+description: Dual-source 3D Gaussian Splatting + Video to editable Blender 5.2+ modeling skill with parametric furniture templates and 5-Gate Strict QA.
+globs:
+alwaysApply: false
+---
+
+When asked to reconstruct a 3D scene from video, multi-view photos, or a 3D Gaussian Splat (`.ply`) into Blender:
+
+1. Read `skills/splat-to-blender/SKILL.md` completely and follow its phase-gated workflow.
+2. Run `python3 skills/splat-to-blender/scripts/doctor.py --json` first to verify `ffmpeg`, `pycolmap`, `brush`, and `blender`.
+3. Use `skills/splat-to-blender/scripts/furniture_templates.py` for iconic furniture (grand piano, C-side table, front-load washer, multi-seat sofa, modern toilet, slanted range hood) and `scene_helpers.py` for recessed sinks/cabinets and procedural PBR materials.
+4. Enforce all 5 Strict QA gates (`coverage_audit.py --strict`, `bvh_audit.py --mode cross-assembly --strict`, `physics_audit.py --strict`, `edge_compare.py`, and `timeline_audit.py`) before reporting completion.

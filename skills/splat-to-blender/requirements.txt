@@ -1,0 +1,5 @@
+pycolmap>=4.0
+numpy>=1.26
+scipy>=1.13
+pillow>=10.0
+matplotlib>=3.9

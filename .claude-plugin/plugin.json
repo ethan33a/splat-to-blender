@@ -1,0 +1,9 @@
+{
+  "name": "splat-to-blender",
+  "version": "1.9.0",
+  "description": "Dual-source (3D Gaussian Splatting + Original Capture Frames) Agent Skill for reconstructing clean, editable, interference-free Blender 5.2+ Cycles/AgX scenes.",
+  "license": "MIT",
+  "skills": [
+    "./skills/splat-to-blender"
+  ]
+}

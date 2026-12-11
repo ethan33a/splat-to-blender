@@ -1,0 +1,25 @@
+# Python & virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local scene outputs & large binaries (never commit user reconstructions)
+runs/
+scenes/
+output/
+*.blend
+*.blend1
+*.ply
+*.glb
+*.pt
+*.pth
+*.safetensors
